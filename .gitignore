@@ -1,0 +1,31 @@
+# Зависимости и сборка
+node_modules/
+app/node_modules/
+app/dist/
+app/.tmp-build/
+.vite/
+*.log
+
+# Android (сборочные артефакты и локальные настройки)
+app/android/.gradle/
+app/android/build/
+app/android/app/build/
+app/android/capacitor-cordova-android-plugins/
+app/android/local.properties
+app/android/app/src/main/assets/public/
+*.keystore
+*.jks
+
+# Готовые артефакты и скриншоты (APK публикуется через GitHub Releases)
+release/
+
+# Системное и редакторы
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# Пользовательские изображения в корне (не часть проекта)
+/Без имени.jpg
+/Рабочее.jpg

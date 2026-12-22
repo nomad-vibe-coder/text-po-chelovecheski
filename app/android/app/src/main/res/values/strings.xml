@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Текст по-человечески</string>
+    <string name="title_activity_main">Текст по-человечески</string>
+    <string name="package_name">ru.chelovecheski.text</string>
+    <string name="custom_url_scheme">ru.chelovecheski.text</string>
+</resources>

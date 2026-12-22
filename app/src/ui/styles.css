@@ -1,0 +1,133 @@
+/* Глобальные стили приложения «Текст по-человечески» (design.md) */
+:root {
+  --bg: #f5f6fa;
+  --surface: #ffffff;
+  --surface-2: #eef1f6;
+  --border: #dde1e8;
+  --border-strong: #c3c9d4;
+  --text: #1a1d26;
+  --text-secondary: #5b6270;
+  --text-muted: #8a91a0;
+  --primary: #3b5bdb;
+  --primary-hover: #364fc7;
+  --primary-soft: #e7ecff;
+  --on-primary: #ffffff;
+  --success: #2f9e44;
+  --success-soft: #d3f9d8;
+  --warning: #e8590c;
+  --warning-soft: #fff4e6;
+  --error: #e03131;
+  --error-soft: #ffe3e3;
+  --diff-added-bg: #d3f9d8;
+  --diff-added-text: #2b8a3e;
+  --diff-removed-bg: #ffe3e3;
+  --diff-removed-text: #c92a2a;
+  --offline: #6b7280;
+  --focus: #748ffc;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-sm: 0 1px 2px rgba(16, 24, 40, 0.06);
+  --shadow-md: 0 4px 12px rgba(16, 24, 40, 0.1);
+  --shadow-lg: 0 12px 32px rgba(16, 24, 40, 0.16);
+  --font-family: 'Inter', 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+}
+
+[data-theme='dark'] {
+  --bg: #12141a;
+  --surface: #1b1e26;
+  --surface-2: #242835;
+  --border: #333846;
+  --border-strong: #454d5f;
+  --text: #eceef2;
+  --text-secondary: #a3a9b7;
+  --text-muted: #7c8394;
+  --primary: #748ffc;
+  --primary-hover: #8aa2ff;
+  --primary-soft: #26305a;
+  --on-primary: #12141a;
+  --success: #63e6be;
+  --success-soft: #1f3b2a;
+  --warning: #ffc078;
+  --warning-soft: #3b2e1a;
+  --error: #ff8787;
+  --error-soft: #472126;
+  --diff-added-bg: #1f3b2a;
+  --diff-added-text: #69db7c;
+  --diff-removed-bg: #472126;
+  --diff-removed-text: #ff8787;
+  --offline: #868e96;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family);
+  background: var(--bg);
+  color: var(--text);
+  font-size: 15px;
+  line-height: 24px;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+button {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Переиспользуемые классы */
+.t-app {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+.t-app input,
+.t-app select,
+.t-app textarea {
+  max-width: 100%;
+  min-width: 0;
+}
+
+.t-scroll {
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border-strong) transparent;
+}
+
+.t-scroll::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.t-scroll::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 4px;
+}
+.t-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
