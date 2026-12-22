@@ -182,10 +182,12 @@ describe('runPipeline (интеграция с fake LLM)', () => {
         provider: () => provider,
         isCanceled: () => canceled,
         chunkSize: () => 100,
+        // Отмена детерминированная: срабатывает сразу после первого прогресса.
+        onProgress: (info) => {
+          if (info.status === 'processing') canceled = true;
+        },
       }),
     );
-    // Отменяем после первого микротик-цикла
-    setTimeout(() => { canceled = true; }, 5);
     await expect(promise).rejects.toMatchObject({ code: 'canceled' });
   });
 
